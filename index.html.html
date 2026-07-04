@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SKELETRIX_ISLAND_MANIFEST_v1.04.txt</title>
+    <!-- 
+    [SYSTEM ERROR] 
+    they said the album wasn't real but the frequencies are leaking.
+    the sequence begins at the number of the curse: 13
+    -->
+    <style>
+        body {
+            background-color: #000000;
+            color: #aaaaaa;
+            font-family: "Courier New", monospace;
+            padding: 15px;
+            font-size: 13px;
+            line-height: 1.4;
+        }
+
+        /* Glitch text that looks broken, not clean */
+        .broken-header {
+            color: #ffffff;
+            font-size: 20px;
+            font-weight: bold;
+            letter-spacing: -1px;
+            background: #1a0000;
+            padding: 5px;
+            display: inline-block;
+            border: 1px dashed #ff0000;
+        }
+
+        a {
+            color: #5555ff;
+            text-decoration: underline;
+        }
+
+        /* Raw terminal line without a stylized wrapper */
+        .raw-terminal {
+            margin: 30px 0;
+            border-top: 1px solid #333;
+            border-bottom: 1px solid #333;
+            padding: 15px 0;
+        }
+
+        .input-line {
+            display: flex;
+            align-items: center;
+            margin-top: 10px;
+        }
+
+        .input-line input {
+            background: transparent;
+            border: none;
+            color: #00ff00;
+            font-family: monospace;
+            font-size: 14px;
+            outline: none;
+            width: 80%;
+            padding-left: 5px;
+        }
+
+        .output-box {
+            color: #ff3333;
+            white-space: pre-wrap;
+            margin-bottom: 10px;
+        }
+
+        .redacted {
+            background-color: #ffffff;
+            color: #ffffff;
+            transition: color 0.3s ease;
+        }
+        .redacted:hover {
+            color: #000000;
+        }
+
+        .sidebar-log {
+            margin-top: 40px;
+            font-size: 11px;
+            color: #555555;
+            border-left: 2px solid #222;
+            padding-left: 10px;
+        }
+
+        ul {
+            list-style-type: "[x] ";
+            padding-left: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <span class="broken-header">SYSTEM://SKELETRIX.ISLAND/TOURISM_BOARD_BANNED_ENTRY</span>
+    
+    <p style="margin-top: 20px;">
+        "Everything is OK. It would be okay. We mentally checked out." <br>
+        The Z06 crashed near the shoreline. The engine is still running but the driver turned into a <span class="redacted" title="Hover to unredact">blurry picture</span>. 
+    </p>
+
+    <hr dotted style="border: none; border-top: 1px dashed #333; margin: 20px 0;">
+
+    <h3>[MANIFEST_NOTES]</h3>
+    <p>If you are reading this, you have bypassed the main sykli gateway. Do not look at the textures. The AI generation loop is collapsing in real-time. Art is sucking the life out of us fr.</p>
+    
+    <ul>
+        <li><strong>LOCATION:</strong> 13 degrees north of the museum.</li>
+        <li><strong>SOUNDTRACK:</strong> "Museum Music" playing from the trees on an infinite loop.</li>
+        <li><strong>CONDITION:</strong> Acute psychosis achieved at 0o0 frequency.</li>
+        <li><strong>WARNING:</strong> Edward King Bass IV is not your friend. Do not give him your hard drive.</li>
+    </ul>
+
+    <!-- INTERACTIVE ARG CORE -->
+    <div class="raw-terminal">
+        <div id="terminal-output" class="output-box">:: SYSTEM IDLE. ENTER OVERRIDE MATRIX KEY...</div>
+        <div class="input-line">
+            <span>SYS_PROMPT@SKELETRIX_ISLAND:~#</span>
+            <input type="text" id="user-input" autofocus autocomplete="off">
+        </div>
+    </div>
+
+    <p style="font-size: 11px; color: #333;">
+        HINT: The system responds to the number of the spiral (13), the condition (psychosis), or the ghost from 2013.
+    </p>
+
+    <div class="sidebar-log">
+        LOG_RECOVERY_2026:<br>
+        > "i had a dream i was making a body of work and nobody could hear it"<br>
+        > skeletrix language initialized... failed... failed... failed...<br>
+        > <span style="text-decoration: line-through;">CIGHT WAS HERE</span>
+    </div>
+
+    <script>
+        const input = document.getElementById('user-input');
+        const output = document.getElementById('terminal-output');
+
+        input.addEventListener('keydown', function(e) {
+            if (e.key === 'Enter') {
+                const val = input.value.trim().toLowerCase();
+                input.value = '';
+                
+                if (val === '13') {
+                    output.innerHTML = `[DECRYPTED]: "Thirteen steps down the spiral corridor. The album wasn't sent to your phone. It was buried under the black sand."\n\n[NEXT_NODE]: ANALYZE STATE OF MIND (enter the condition)`;
+                    output.style.color = "#00ff00";
+                } else if (val === 'psychosis') {
+                    output.innerHTML = `[DECRYPTED]: "The blurry pictures are spreading."\n\n[CRITICAL]: Look at the log recovery below. Who was there before Edward? Enter the old 2013 alias to shut down the server script.`;
+                    output.style.color = "#ffff00";
+                } else if (val === 'cight') {
+                    output.innerHTML = `[SUCCESS]: SERVER COLLAPSED. THE REALITY REBOOTED TO 2013.\n\nFLAG: "SKELETRIX_RADIO_FOUND_2026"`;
+                    output.style.color = "#00ffff";
+                } else if (val === 'help') {
+                    output.innerHTML = `:: AVAILABLE OVERRIDES: [13] [psychosis] [cight]`;
+                    output.style.color = "#aaaaaa";
+                } else {
+                    output.innerHTML = `:: ERROR: "${val}" IS NOT RECOGNIZED IN THE SKELETRIX LANGUAGE. SYSTEM LOCK IN PROGRESS.`;
+                    output.style.color = "#ff3333";
+                }
+            }
+        });
+    </script>
+</body>
+</html>
